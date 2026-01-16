@@ -1,6 +1,8 @@
-from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import select
+from sqlalchemy.ext.asyncio import AsyncSession
+
 from .models import Video
+
 
 async def create_video(db: AsyncSession, data):
     video = Video(**data.dict())

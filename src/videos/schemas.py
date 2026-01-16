@@ -1,6 +1,8 @@
-from pydantic import BaseModel, Field
 from datetime import datetime, timedelta
 from typing import Literal
+
+from pydantic import BaseModel, Field
+
 
 class VideoCreate(BaseModel):
     video_path: str = Field(..., min_length=1)

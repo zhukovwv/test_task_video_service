@@ -1,5 +1,5 @@
-from sqlalchemy import String, Integer, DateTime, Interval
-from sqlalchemy.orm import Mapped, mapped_column, DeclarativeBase
+from sqlalchemy import DateTime, Integer, Interval, String
+from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
 from sqlalchemy.sql import func
 
 

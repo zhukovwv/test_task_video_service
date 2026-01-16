@@ -1,8 +1,9 @@
 from contextlib import asynccontextmanager
+
 from fastapi import FastAPI
 
-from src.settings import settings
 from src.database import engine
+from src.settings import settings
 from src.videos.models import Base
 from src.videos.router import router as videos_router
 
