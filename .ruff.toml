@@ -1,0 +1,23 @@
+line-length = 100
+target-version = "py310"
+
+[lint]
+select = [
+    "E",  # pycodestyle errors
+    "F",  # pyflakes
+    "I",  # isort
+    "B",  # bugbear
+    "UP", # pyupgrade
+]
+
+ignore = [
+    "B008",  # FastAPI Depends() false positives
+]
+
+exclude = [
+    ".venv",
+    "venv",
+    "__pycache__",
+    ".mypy_cache",
+    ".ruff_cache",
+]
